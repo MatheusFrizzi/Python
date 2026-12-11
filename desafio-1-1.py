@@ -1,0 +1,17 @@
+print("=============================") 
+print("CNPJ: 13.432.378/2585-21     ") 
+print("-----------------------------") 
+print("ITEM                    VALOR") 
+print("Leite                 R$  4,30") 
+print("Ovos                  R$  12,30") 
+print("Farinha               R$  9,30") 
+print("Chocolate             R$  14,30")
+print("Açucar                R$  11,30")
+print("Suco de laranja       R$  18,00")
+print("-----------------------------") 
+print("TOTAL                R$ 69,50") 
+print("=============================") 
+print("Pagamento aprovado.") 
+print("Obrigado e volte sempre!") 
+
+
